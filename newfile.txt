@@ -1,6 +1,9 @@
 something
+<<<<<<< HEAD
 
 1
 2
 3
 newline
+=======
+>>>>>>> parent of 43c4d83 (Add new line to newfile)
